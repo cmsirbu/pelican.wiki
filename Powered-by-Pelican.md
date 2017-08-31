@@ -179,7 +179,7 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 ## bytefish.de
 
-- Site: http://www.bytefish.de
+- Site: https://www.bytefish.de
 - Source: https://github.com/bytefish/bytefish.de
 - Theme: custom
 - Features:
